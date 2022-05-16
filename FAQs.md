@@ -1,4 +1,4 @@
-### Q: I'm seeing a 404 page, or a report from a previous commit.
+### Q: I'm seeing a 404 page, or an outdated report from a previous commit.
 
 **Answer:**
 
