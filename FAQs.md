@@ -1,6 +1,4 @@
-### Q: I'm seeing a 404 page, or an outdated report from a previous commit.
-
-**Answer:**
+### I'm seeing a 404 page, or an outdated report from a previous commit.
 
 Try the following:
 - View the report in an incognito tab.
